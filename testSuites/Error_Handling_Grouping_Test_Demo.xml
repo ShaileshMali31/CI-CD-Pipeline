@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel = "tests" name="Suite">
+
+<groups>
+<run>
+
+<include name = "Error-Handling"/>
+
+</run>
+
+</groups>
+
+
+  <test thread-count="5" name="Submit_Order_Test">
+   <classes>
+      <class name="Page_Object_Model.End_To_End_Test_Case_With_Page_Factory"/>
+    </classes>
+    </test>
+  
+    <test thread-count="5" name="Error_Validation_Test">
+     <classes>
+      <class name="Page_Object_Model.Error_Validation"/>
+    </classes>
+
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
